@@ -1,0 +1,28 @@
+{
+  "name": "blogging-platform-api",
+  "version": "1.0.0",
+  "description": "A simple RESTful API for blogging platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node . ",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lrbn86/blogging-platform-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lrbn86/blogging-platform-api/issues"
+  },
+  "homepage": "https://github.com/lrbn86/blogging-platform-api#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.0",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1"
+  }
+}
